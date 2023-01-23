@@ -1,4 +1,4 @@
-# Welcome!
+Welcome!
 
 This is the Pseudo Code Translator wiki. Feel free to explore any of the contents described below in order to learn how to use the software.
 
